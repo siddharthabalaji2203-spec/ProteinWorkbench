@@ -35,7 +35,6 @@ ProteinWorkbench/
     ├── sequence/
     ├── structure/
     └── simulation/
-```
 
 ## Computational Toolchain
 
