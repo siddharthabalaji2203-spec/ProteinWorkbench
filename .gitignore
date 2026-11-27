@@ -47,3 +47,6 @@ figures/*
 
 # Preserve directory structure
 !.gitkeep
+!results/structure/1UBQ_vs_3ONS_tmalign.txt
+!results/structure/1UBQ_3ONS_superposition.pse
+!figures/1UBQ_vs_3ONS_superposition.png
