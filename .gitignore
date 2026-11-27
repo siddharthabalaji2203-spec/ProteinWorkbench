@@ -31,8 +31,19 @@ results/*
 !results/sequence/
 !results/structure/
 !results/simulation/
-results/*/*
+
+# Ignore generated outputs by default
+results/sequence/*
+results/structure/*
+results/simulation/*
 figures/*
+
+# Preserve benchmark deliverables
+!results/structure/1UBQ_residue_features.csv
+!results/structure/1UBQ_accessibility.pse
+!results/structure/1UBQ_visualization.pse
+!figures/1UBQ_relative_accessibility.png
+!figures/1UBQ_secondary_structure.png
 
 # Preserve directory structure
 !.gitkeep
