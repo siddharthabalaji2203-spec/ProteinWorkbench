@@ -55,13 +55,25 @@ ProteinWorkbench/
 
 ## Current Development Status
 
-**Stage: Workstation and project infrastructure established.**
+**Stage: Initial ubiquitin structural-biology benchmark completed.**
 
 The computational environment has been configured and documented, including GPU-enabled PyTorch and OpenMM.
 
-The first structural-biology benchmark, using ubiquitin (PDB ID: 1UBQ), is planned as the initial practical study.
+The initial benchmark uses ubiquitin (PDB ID: 1UBQ; chain A) as a test system.
 
-No benchmark results are claimed yet.
+Completed analyses include:
+- Protein sequence extraction and amino-acid composition.
+- Physicochemical characterization.
+- Secondary-structure assignment using DSSP.
+- Residue-level relative solvent accessibility analysis.
+- Molecular visualization and accessibility mapping using PyMOL.
+- Export of residue-level structural features to CSV.
+- Analytical visualization of accessibility and secondary-structure composition.
+
+Structural comparison and molecular simulation remain planned stages.
+
+Results are preliminary computational characterizations of the selected structure, not experimental findings.
+
 
 ## Planned Roadmap
 
