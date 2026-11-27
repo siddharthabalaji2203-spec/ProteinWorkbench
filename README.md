@@ -15,18 +15,19 @@ The project emphasizes practical implementation, scientific reasoning, reproduci
 - Develop foundations in molecular simulation.
 - Build reproducible computational biology tools and workflows.
 
-##Project Structure
+## Project Structure
 
+```text
 ProteinWorkbench/
-├── configs/       # Environment and workflow configurations
+├── configs/                # Environment and workflow configurations
 ├── data/
-│   ├── raw/       # Original, unmodified input data
-│   ├── processed/ # Cleaned and transformed data
-│   └── reference/ # Reference structures and annotations
-├── docs/          # Documentation and workstation records
-├── figures/       # Generated visualizations
-├── logs/          # Execution logs
-├── notebooks/     # Exploratory analysis
+│   ├── raw/                # Original, unmodified input data
+│   ├── processed/          # Cleaned and transformed data
+│   └── reference/          # Reference structures and annotations
+├── docs/                   # Documentation and workstation records
+├── figures/                # Generated visualizations
+├── logs/                   # Execution logs
+├── notebooks/              # Exploratory analysis
 ├── results/
 │   ├── sequence/
 │   ├── structure/
@@ -35,6 +36,8 @@ ProteinWorkbench/
     ├── sequence/
     ├── structure/
     └── simulation/
+```
+
 
 ## Computational Toolchain
 
