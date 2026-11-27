@@ -1,0 +1,52 @@
+name: pdbfixer-env
+channels:
+  - conda-forge
+dependencies:
+  - _openmp_mutex=4.5
+  - bzip2=1.0.8
+  - ca-certificates=2026.11.20
+  - cuda-nvrtc=13.4.92
+  - cuda-version=13.4
+  - ld_impl_linux-64=2.46.1
+  - legacy-cgi=2.6.4
+  - libblas=3.11.0
+  - libcblas=3.11.0
+  - libcufft=12.4.0.43
+  - libexpat=2.11.0
+  - libffi=3.7.0
+  - libgcc=16.2.0
+  - libgfortran=16.2.0
+  - libgfortran5=16.2.0
+  - libgomp=16.2.0
+  - liblapack=3.11.0
+  - liblzma=5.8.3
+  - libnsl=2.0.1
+  - libopenblas=0.3.34
+  - libpython=3.11.18
+  - librocm-core=7.2.4
+  - libsqlite=3.54.1
+  - libstdcxx=16.2.0
+  - libuuid=2.42.4
+  - libxcrypt=4.4.38
+  - libzlib=1.3.2
+  - ncurses=6.6
+  - numpy=2.4.6
+  - ocl-icd=2.3.4
+  - ocl-icd-system=1.0.0
+  - opencl-headers=2025.06.13
+  - openmm=8.6.1
+  - openssl=3.6.5
+  - packaging=26.4
+  - pdbfixer=1.12
+  - pip=26.2.2
+  - python=3.11.18
+  - python_abi=3.11
+  - readline=8.3
+  - rocm-core=7.2.4
+  - scipy=1.17.1
+  - setuptools=84.2.1
+  - tk=8.6.13
+  - tzdata=2026e
+  - wheel=0.48.0
+  - zstd=1.5.7
+prefix: /home/spectrax/miniforge3/envs/pdbfixer-env

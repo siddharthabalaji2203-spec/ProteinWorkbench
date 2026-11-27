@@ -1,0 +1,24 @@
+]633;E;echo "# ProteinWorkbench — Workstation Record";392da87f-d921-46fe-b1d3-7278b079a4db]633;C# ProteinWorkbench — Workstation Record
+
+## Operating System
+Ubuntu 24.04.5 LTS
+6.18.33.2-microsoft-standard-WSL2
+
+## CPU
+CPU(s):                                  12
+Model name:                              AMD Ryzen 5 7535HS with Radeon Graphics
+
+## GPU
+name, memory.total [MiB], driver_version
+NVIDIA GeForce RTX 3050 Laptop GPU, 4096 MiB, 616.87
+
+## Compilers and Build Tools
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake version 3.28.3
+
+## Python
+Python 3.12.3 (core research environment)
+
+## Conda
+conda 26.9.4
